@@ -1,0 +1,17 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Cache e bytecode Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Flask / Variáveis de ambiente
+instance/
+.env
+.env.local
+
+# Testes e ferramentas
+.pytest_cache/
+.coverage
