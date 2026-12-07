@@ -8,10 +8,11 @@ Projeto prático desenvolvido na **Semana 3** da disciplina **PP4 (2026.2)** par
 
 ```text
 api/
-├── servidor.py   # API REST em Flask (armazenamento em memória)
-├── cliente.py    # Cliente CLI em Python consumindo a API com requests
-├── .gitignore    # Arquivos ignorados pelo Git (.venv, __pycache__, etc.)
-└── README.md     # Este guia
+├── servidor.py       # API REST em Flask (armazenamento em memória)
+├── cliente.py        # Cliente CLI em Python consumindo a API com requests
+├── requirements.txt  # Dependências Python do projeto (Flask e requests)
+├── .gitignore        # Arquivos ignorados pelo Git (.venv, __pycache__, etc.)
+└── README.md         # Este guia
 ```
 
 Atualmente, o projeto já vem com a listagem de enquetes (`GET /enquetes`) implementada tanto no servidor quanto no cliente como exemplo de referência. As demais funcionalidades devem ser implementadas seguindo as especificações abaixo.
@@ -49,7 +50,7 @@ python -m venv .venv
 ### 3. Instalar as dependências
 
 ```bash
-pip install flask requests
+pip install -r requirements.txt
 ```
 
 ### 4. Executar o servidor e o cliente
